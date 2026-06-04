@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Challenge</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        max-width: 720px;
+        margin: 2rem auto;
+        padding: 0 1.25rem 4rem;
+        line-height: 1.6;
+        color: #111;
+        background: #fff;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          color: #eee;
+          background: #111;
+        }
+        a {
+          color: #7aa8ff;
+        }
+      }
+      h1 {
+        margin-bottom: 0.25rem;
+      }
+      .subtitle {
+        color: #666;
+        margin-top: 0;
+      }
+      h2 {
+        margin-top: 2.25rem;
+        border-bottom: 1px solid #8884;
+        padding-bottom: 0.25rem;
+      }
+      h3 {
+        margin-top: 1.5rem;
+      }
+      ul {
+        padding-left: 1.25rem;
+      }
+      li {
+        margin-bottom: 0.35rem;
+      }
+      code {
+        background: #8881;
+        padding: 0.1rem 0.35rem;
+        border-radius: 3px;
+        font-size: 0.95em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Challenge (the &ldquo;App&rdquo;) &middot; Last updated: June 4, 2026</p>
+
+    <p>
+      This Privacy Policy explains what information the App collects, how it is used, who it is shared with, and the
+      choices you have. The App is operated by Tommy Wilson (&ldquo;we&rdquo;, &ldquo;us&rdquo;). If you have any questions, email
+      <a href="mailto:tdonwilson@gmail.com">tdonwilson@gmail.com</a>.
+    </p>
+
+    <h2>1. Information we collect</h2>
+
+    <h3>1.1 Information you provide</h3>
+    <ul>
+      <li><strong>Account credentials</strong> &mdash; email address and password, used to sign you in.</li>
+      <li><strong>Username</strong> &mdash; a display name you choose during onboarding. Your username is visible to
+        other users on leaderboards and friend lists.</li>
+      <li><strong>Photo submissions</strong> &mdash; the photos you capture and submit in response to a daily prompt.</li>
+      <li><strong>Friends</strong> &mdash; the list of other users you choose to add as friends.</li>
+    </ul>
+
+    <h3>1.2 Information collected automatically</h3>
+    <ul>
+      <li><strong>Push notification token</strong> &mdash; if you grant notification permission, the App stores an Expo
+        push token so we can send you daily prompt reminders. You can revoke notification permission at any time in
+        your device settings.</li>
+      <li><strong>Device timezone</strong> &mdash; used to deliver each day&rsquo;s challenge at the right local time.</li>
+      <li><strong>Submission metadata</strong> &mdash; timestamps, the challenge a submission belongs to, and the
+        AI-generated score for the photo.</li>
+    </ul>
+
+    <h3>1.3 What we do <em>not</em> collect</h3>
+    <ul>
+      <li>We do not collect precise or approximate location.</li>
+      <li>We do not use third-party analytics or advertising SDKs.</li>
+      <li>We do not show ads.</li>
+      <li>We do not access your contacts, microphone, or files outside the App.</li>
+    </ul>
+
+    <h2>2. How we use information</h2>
+    <ul>
+      <li>To create and authenticate your account.</li>
+      <li>To deliver each day&rsquo;s challenge and accept your submission.</li>
+      <li>To score your photo submissions using AI (see &ldquo;AI processing&rdquo; below).</li>
+      <li>To display leaderboards and let you connect with friends within the App.</li>
+      <li>To send push notifications you have opted in to.</li>
+      <li>To debug, monitor reliability, and prevent abuse.</li>
+    </ul>
+
+    <h2>3. AI processing of your photos</h2>
+    <p>
+      When you submit a photo, it is sent to Anthropic&rsquo;s Claude API for automated scoring against the day&rsquo;s
+      prompt. Specifically, we use the <code>claude-haiku-4-5</code> and <code>claude-sonnet-4-6</code> models.
+      Anthropic processes the photo as a subprocessor under its API terms and does not use API content to train its
+      models. The score and a brief AI-generated note are stored with your submission. The original photo remains in
+      our private storage and is not shared with any other third party.
+    </p>
+
+    <h2>4. Who we share information with</h2>
+    <p>We do not sell your personal information. We share information only with the following service providers, who
+      process it on our behalf:</p>
+    <ul>
+      <li><strong>Supabase</strong> &mdash; authentication, database, and private storage for your account data and
+        photos.</li>
+      <li><strong>Anthropic</strong> &mdash; automated photo scoring (see Section 3).</li>
+      <li><strong>Expo (Expo Application Services)</strong> &mdash; delivery of push notifications and over-the-air
+        updates to the App.</li>
+      <li><strong>Google Play</strong> and <strong>Apple App Store</strong> &mdash; distribution of the App and, where
+        applicable, crash diagnostics provided by the platform.</li>
+    </ul>
+    <p>
+      We may also disclose information if required by law, to enforce our terms, or to protect the rights, safety, or
+      property of users or the public.
+    </p>
+
+    <h2>5. Visibility of your content</h2>
+    <ul>
+      <li>Your username is visible to other users on leaderboards and on your friends&rsquo; views.</li>
+      <li>Your photo submissions are visible to your friends and may be visible on leaderboards within the App. They
+        are not made public outside the App.</li>
+      <li>Your email address is never shown to other users.</li>
+    </ul>
+
+    <h2>6. Data retention</h2>
+    <p>
+      We retain your account data, submissions, and friend connections for as long as your account is active. If you
+      delete your account, we delete your profile, submissions, and friend connections from our active systems within
+      30 days. Backups containing this data may persist for up to 90 days before being overwritten.
+    </p>
+
+    <h2>7. Your rights and choices</h2>
+    <ul>
+      <li><strong>Access &amp; correction</strong> &mdash; you can view and edit your username and notification
+        preferences in the App.</li>
+      <li><strong>Notifications</strong> &mdash; revoke notification permission in your device settings at any time.</li>
+      <li><strong>Camera access</strong> &mdash; revoke camera permission in your device settings; you will not be
+        able to submit new photos until you re-enable it.</li>
+      <li><strong>Account deletion</strong> &mdash; to delete your account and associated data, email
+        <a href="mailto:tdonwilson@gmail.com">tdonwilson@gmail.com</a> from your account&rsquo;s email address. We will
+        confirm and process the deletion within 30 days.</li>
+      <li><strong>Residents of the EU/UK, California, and other regions with applicable privacy laws</strong> may have
+        additional rights (access, portability, restriction, objection, non-discrimination). Contact us at the email
+        above to exercise them.</li>
+    </ul>
+
+    <h2>8. Children</h2>
+    <p>
+      The App is not directed to children under 13, and we do not knowingly collect personal information from children
+      under 13. If you believe a child has provided information through the App, email us and we will delete it.
+    </p>
+
+    <h2>9. Security</h2>
+    <p>
+      All traffic between the App and our servers is encrypted in transit (HTTPS/TLS). Photos are stored in a private
+      Supabase storage bucket accessible only to authorized requests. No service can guarantee absolute security; you
+      use the App at your own risk.
+    </p>
+
+    <h2>10. International transfers</h2>
+    <p>
+      Our service providers (Supabase, Anthropic, Expo, Google, Apple) may process your information in the United
+      States or other countries. By using the App, you consent to this processing.
+    </p>
+
+    <h2>11. Changes to this policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. We will update the &ldquo;Last updated&rdquo; date at the
+      top of this page. Material changes will be communicated within the App or by email where reasonable.
+    </p>
+
+    <h2>12. Contact</h2>
+    <p>
+      Tommy Wilson<br />
+      <a href="mailto:tdonwilson@gmail.com">tdonwilson@gmail.com</a>
+    </p>
+  </body>
+</html>
